@@ -102,16 +102,6 @@ H. Zhang, **Shuo Zhang**, J. Jin, Q. Zeng, R. Li, D. Wang
   [ [Paper](https://doi.org/10.1016/j.jclepro.2026.148510) ]
 
 ### 🗓️ 2025
-* **EECD-Net: An energy-efficient crack detection framework integrating super-resolution, spiking neural networks, and gated attention**<br>
-  **S. Zhang**, S. Tong, K. Pang.<br>
-  *IEEE Access*, Vol. 13, pp. 217349–217363, 2025.<br>
-  [ [Paper](https://doi.org/10.1109/ACCESS.2025.3647946) ]
-
-* **Leveraging LightGBM for High-Accuracy Telecom Fraud Detection with Clustering-Based Undersampling**<br>
-  **S. Zhang**, B. Zhang, S. Hou, Z. Fu.<br>
-  *8th International Symposium on Big Data and Applied Statistics (ISBDAS)*, pp. 384–388, 2025.<br>
-  [ [Paper](https://doi.org/10.1109/ISBDAS64762.2025.11117117) ]
-
 * **RobustVLA: Robustness-aware reinforcement post-training for vision-language-action models**<br>
   H. Zhang, **S. Zhang**, J. Jin, Q. Zeng, R. Li, D. Wang.<br>
   *arXiv preprint arXiv:2511.01331*, 2025.<br>
