@@ -6,14 +6,17 @@ main:
   - title: "News"
     url: "/#-news"
 
+  - title: "Representative Work"
+    url: "/#-representative-work"
+
   - title: "Publications"
     url: "/#-publications"
 
   - title: "Honors and Awards"
     url: "/#-honors-and-awards"
 
-  - title: "Educations"
-    url: "/#-educations"
+  - title: "Education"
+    url: "/#-education"
 
   - title: "Invited Talks"
     url: "/#-invited-talks"

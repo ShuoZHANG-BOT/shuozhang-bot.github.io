@@ -6,8 +6,8 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "phd student"
-description              : "Ph.D. Student in Mathematics "
+title                    : "Shuo Zhang"
+description              : "Scientific machine learning and AI for science"
 repository               : "ShuoZHANG-BOT/shuozhang-bot.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -22,12 +22,12 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Shuo Zhang"
-  avatar           : "images/ttu.png"
-  bio              : "Texas Tech University"
+  avatar           : "images/avatar.jpg"
+  bio              : "Ph.D. Student in Mathematics, Texas Tech University"
   location         : "Lubbock, Texas, USA"
   employer         :
   pubmed           : 
-  googlescholar    : ""
+  googlescholar    : # e.g., "https://scholar.google.com/citations?user=XXXX"
   email            : "shuo.zhang@ttu.edu"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
@@ -37,7 +37,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : # e.g., "github username"
+  github           : "ShuoZHANG-BOT"
   google_plus      :
   keybase          :
   instagram        :
@@ -136,7 +136,7 @@ sass:
 
 # Outputting
 permalink: /:categories/:title/
-timezone: Asia/Shanghai # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: America/Chicago # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
