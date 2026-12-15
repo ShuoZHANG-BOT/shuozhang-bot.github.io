@@ -101,6 +101,11 @@ H. Zhang, **Shuo Zhang**, J. Jin, Q. Zeng, R. Li, D. Wang
   *IEEE International Conference on Image Processing (ICIP)*, 2026.<br>
   [ [Paper](https://doi.org/10.1109/ICIP61757.2026.11630530) ]
 
+* **Embedding Propagation Physics in Neural Operators for Multi-Source Sound Localization Across Microphone Arrays**<br>
+  M. Wang, B. Zhang, Z. Fu, **S. Zhang**.<br>
+  *arXiv preprint arXiv:2612.20261*, 2026.<br>
+  [ [arXiv](https://arxiv.org/abs/2612.20261) ] [ [Code](https://github.com/ShuoZHANG-BOT/GKNO) ]
+
 * **CRL-VLA: Continual Vision-Language-Action Learning**<br>
   Q. Zeng, **S. Zhang**, H. Zhang, R. Wang, H. Zhao, L. Zhao, R. Li, D. Wang, et al.<br>
   *arXiv preprint arXiv:2602.03445*, 2026.<br>
