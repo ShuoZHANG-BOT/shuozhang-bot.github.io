@@ -78,8 +78,6 @@ H. Zhang, **Shuo Zhang**, J. Jin, Q. Zeng, R. Li, D. Wang
 
 # 📝 Publications
 
-\* Equal contribution.
-
 ### 🗓️ 2026
 * **Cheap Physics and Costly Labels in Neural Operators: How Much Physics Pretraining Is a Label Worth?**<br>
   **S. Zhang**, S. Liang.<br>
@@ -92,7 +90,7 @@ H. Zhang, **Shuo Zhang**, J. Jin, Q. Zeng, R. Li, D. Wang
   [ [arXiv](https://arxiv.org/abs/2611.10217) ] [ [Code](https://github.com/ShuoZHANG-BOT/CheapPhysics-NO) ]
 
 * **REST-SNN: Regularized and Efficient Spatio-Temporal Attention for Robust Spiking Neural Networks**<br>
-  Y. Zhang\*, **S. Zhang\***, Y. Wang, R. Fan, U. Nauman, C. Zhu.<br>
+  Y. Zhang\*, **S. Zhang\***, Y. Wang, R. Fan, U. Nauman, C. Zhu. (\* Equal contribution)<br>
   *Neurocomputing*, Vol. 705, 134938, 2026.<br>
   [ [Paper](https://doi.org/10.1016/j.neucom.2026.134938) ]
 
@@ -102,7 +100,7 @@ H. Zhang, **Shuo Zhang**, J. Jin, Q. Zeng, R. Li, D. Wang
   [ [Paper](https://doi.org/10.1109/ICIP61757.2026.11630530) ]
 
 * **Embedding Propagation Physics in Neural Operators for Multi-Source Sound Localization Across Microphone Arrays**<br>
-  M. Wang, B. Zhang, Z. Fu, **S. Zhang**.<br>
+  M. Wang, B. Zhang, Z. Fu, **S. Zhang†**. († Corresponding author)<br>
   *arXiv preprint arXiv:2612.20261*, 2026.<br>
   [ [arXiv](https://arxiv.org/abs/2612.20261) ] [ [Code](https://github.com/ShuoZHANG-BOT/GKNO) ]
 
