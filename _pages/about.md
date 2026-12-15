@@ -27,11 +27,26 @@ My research is in **scientific machine learning** and **AI for science**. I stud
 - **Robust learning:** models that stay reliable under noise and distribution shift.
 
 # 🔥 News
+- *2026.12*: &nbsp;📄 New preprint on how much physics pretraining a label is worth in neural operators is on [arXiv](https://arxiv.org/abs/2612.19569).
 - *2026.11*: &nbsp;📄 Our preprint on using cheap physics for data-efficient neural operators is on [arXiv](https://arxiv.org/abs/2611.10217).
 - *2026.08*: &nbsp;🎉 Started my Ph.D. in Mathematics at Texas Tech University.
 - *2025.11*: &nbsp;🤖 RobustVLA, on robustness-aware RL post-training for vision-language-action models, is on [arXiv](https://arxiv.org/abs/2511.01331).
 
 # 📌 Representative Work
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/papers/exchange_law.jpg' alt="Spectral division of labor between physics pretraining and label fine-tuning" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**[Cheap Physics and Costly Labels in Neural Operators: How Much Physics Pretraining Is a Label Worth?](https://arxiv.org/abs/2612.19569)**
+
+**Shuo Zhang**, Senwei Liang
+
+[**Paper**](https://arxiv.org/abs/2612.19569) \| [**Code**](https://github.com/ShuoZHANG-BOT/physlabel-exchange)
+
+- A spectral analysis of physics pretraining followed by label fine-tuning: labels erase pretrained error, including the discretization floor, on the frequencies they cover.
+- An **exchange law**: adding labels can decrease, leave unchanged, or even increase the pretraining needed, depending on factors such as PDE order and input smoothness.
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/papers/rethinking_pi_init.jpg' alt="Overview of Physics-Informed Initialization (PI-Init)" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -66,6 +81,11 @@ H. Zhang, **Shuo Zhang**, J. Jin, Q. Zeng, R. Li, D. Wang
 \* Equal contribution.
 
 ### 🗓️ 2026
+* **Cheap Physics and Costly Labels in Neural Operators: How Much Physics Pretraining Is a Label Worth?**<br>
+  **S. Zhang**, S. Liang.<br>
+  *arXiv preprint arXiv:2612.19569*, 2026.<br>
+  [ [arXiv](https://arxiv.org/abs/2612.19569) ] [ [Code](https://github.com/ShuoZHANG-BOT/physlabel-exchange) ]
+
 * **Rethinking How to Leverage Cheap Physics for Data-Efficient Neural Operators**<br>
   **S. Zhang**, S. Liang.<br>
   *arXiv preprint arXiv:2611.10217*, 2026.<br>
